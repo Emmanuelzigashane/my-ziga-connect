@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Ziga Connect - J.C.G</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#0a1a4d">
+<style>
+body{font-family:Arial;background:#0a1a4d;color:white;text-align:center;padding:20px}
+.box{background:white;color:#0a1a4d;padding:20px;border-radius:15px}
+button{background:#f5c542;border:none;padding:12px 20px;border-radius:10px;font-weight:bold}
+</style>
+</head>
+<body>
+<h1>MY ZIGA CONNECT</h1>
+<h2>J.C.G - Gethsémané</h2>
+<p>Deux grandes journées d'action évangélique</p>
+<p>05 - 06/12/2026 | 14h30 - 18h00</p>
+<div class="box">
+<p><b>Lieu :</b> Q. Kinkole, Av. Yamba Yamba N°47</p>
+<p>Avec JFCS</p>
+<button onclick="alert('Bienvenue dans My Ziga Connect !')">Entrer</button>
+</div>
+<script>
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js')}
+</script>
+</body>
+</html>
